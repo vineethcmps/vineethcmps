@@ -1,71 +1,69 @@
 # Vineeth Chinmaya Murthy 🚀
 
-> AI/ML Engineer | Model Development | Computer Vision
+> AI Engineer | Conversational AI | Computer Vision
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/vineethcmps)
 [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:vineethcmps@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Bengaluru-green)](https://www.google.com/maps/place/Bengaluru)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-purple)](https://vineethcmps.github.io/)
 
 ## 🎯 Summary
 
-AI/ML professional crafting cutting-edge solutions with expertise in PyTorch, TensorFlow, and Langchain. Passionate about building AI systems that solve real-world problems.
+At Different, I work on conversational AI. I build controls that let people choose which words an agent can rewrite and which it should keep. Before that, I worked on document Q&A and computer vision.
 
 ## 💻 Skills
 
 ```python
 skills = {
-    "Programming": ["Python", "C++"],
-    "AI/ML": ["TensorFlow", "PyTorch", "Langchain"],
+    "Programming": ["Python", "TypeScript", "Java", "Rust", "SQL", "C++"],
+    "AI/ML": ["TensorFlow", "PyTorch", "LangChain"],
     "Deep_Learning": ["CNNs", "RNNs", "Transformers"],
     "Computer_Vision": ["Object Detection", "Classification", "Segmentation"],
     "LLMs": ["GPT-4", "GPT-4o"],
+    "Agents": ["LangGraph", "Mastra", "Langfuse"],
     "Tools": ["Git", "Jira", "Weaviate", "OpenCV", "OpenCL", "OpenGL"]
 }
 ```
 
 ## 🚀 Experience
 
-### Model Development Engineer | Instabase | 2020 - Present
+### Member of Technical Staff | Different | May 2025 - Present
 
-#### 🤖 LLM Development & Optimization
-- 🏗️ Architected RAG-based document understanding platform [aihub.instabase.com](https://aihub.instabase.com)
-- 📈 Developed chunk-based retrieval (0.66875 score on local tests)
-- 🔄 Implemented out-of-context question handling
-- ⚡ Optimized MS lite model performance
+#### 🎨 Personalized Marketing
+- 🏗️ Built a system that tailors marketing copy to the account, audience and industry
+- 🛡️ Added controls that keep chosen wording intact across chats, ads and landing pages
 
-#### 🛡️ Vulnerability Remediation
-- Fixed Langchain vulnerabilities
-- Upgraded OpenAI and Langchain libraries
+#### 🤖 Agent Development & Evaluation
+- 🔄 Ran simulated conversations and used the results to improve agent responses
+- 📈 Benchmarked editing models to find one that produced better copy in less time
 
-### Data Scientist | ShareChat | 2019 - 2020
+### Software Engineer, Model Development | Instabase | Jul 2020 - May 2025
 
-#### 🎨 Visual Effects
-- Created neural network-based audio-visual effects
-- Android platform implementation
+Started as an Application Engineer and moved into model development in Feb 2022.
+
+#### 🔍 Document Q&A
+- 🏗️ Designed and launched [AI Hub](https://aihub.instabase.com), using retrieval-augmented generation (RAG) to answer questions about documents
+- 🔍 Linked retrieved passages to their original pages so readers could check the answers
+- 🤖 Trained language models for document understanding and built a platform for generative AI agents
+
+### Data Scientist | ShareChat | Dec 2019 - Jul 2020
 
 #### 🔍 Content Moderation
-- Multimodal NSFW/SFW classification
-- Kubernetes deployment and data pipeline
+- Combined natural language processing and computer vision to moderate media
+- Took models from data preparation and training through production deployment
 
-### Senior Engineer | Ittiam Systems | 2019
+### Engineer → Senior Engineer | Ittiam Systems | Jul 2017 - Dec 2019
 
 #### 👁️ Computer Vision
-- Person/face detection with single-shot networks
-- Deep learning feature matching for tracking
+- Built systems to detect and track people for retail analytics
 
-#### 🔧 Edge Computing
-- Neural network inference optimization
-- DEXTR & SiamMask annotation tools
-
-### Engineer | Ittiam Systems | 2017 - 2019
-
-- 🔄 Optical flow optimization
-- 💻 OpenCL GPU kernel implementation
-- 🏗️ JobQueue-based pipeline architecture
+#### 🔧 Image Processing
+- ⚡ Implemented GPU-based image distortion correction
+- 🔄 Built a job queue to coordinate camera capture, optical flow, object detection, recognition and tracking
 
 ## 🎓 Education
 
-### B.E. (Honors) Electronics and Communication
+### B.E. (Honors) Electronics and Communication Engineering
 **R. V. College of Engineering, Bangalore** | 2017
 
 ## 🏆 Awards
@@ -76,7 +74,7 @@ skills = {
 ---
 
 <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical" alt="GitHub Stats">
+    <a href="https://github.com/vineethcmps">@vineethcmps on GitHub</a>
 </div>
 
 > 💡 Open to collaboration on interesting AI/ML projects!
