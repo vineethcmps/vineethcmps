@@ -1,6 +1,6 @@
 # Vineeth Chinmaya Murthy 🚀
 
-> AI Engineer | AI for Marketing | Computer Vision
+> AI/ML Engineer | Model Development | Computer Vision
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/vineethcmps)
 [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:vineethcmps@gmail.com)
