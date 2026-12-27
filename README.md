@@ -1,6 +1,6 @@
 # Vineeth Chinmaya Murthy 🚀
 
-> AI Engineer | Conversational AI | Computer Vision
+> AI Engineer | AI for Marketing | Computer Vision
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/vineethcmps)
 [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:vineethcmps@gmail.com)
@@ -9,7 +9,7 @@
 
 ## 🎯 Summary
 
-At Different, I work on conversational AI. I build controls that let people choose which words an agent can rewrite and which it should keep. Before that, I worked on document Q&A and computer vision.
+At Different, I build AI tools that personalize marketing copy for different audiences. I compare editing models for copy quality and speed. Before that, I worked on document Q&A and computer vision.
 
 ## 💻 Skills
 
@@ -29,12 +29,12 @@ skills = {
 
 ### Member of Technical Staff | Different | May 2025 - Present
 
-#### 🎨 Personalized Marketing
+#### 🎨 Marketing Copy Personalization
 - 🏗️ Built a system that tailors marketing copy to the account, audience and industry
 - 🛡️ Added controls that keep chosen wording intact across chats, ads and landing pages
 
-#### 🤖 Agent Development & Evaluation
-- 🔄 Ran simulated conversations and used the results to improve agent responses
+#### 🤖 Marketing Copy & Agent Evaluation
+- 🔄 Used simulated conversations to evaluate and improve how the agent responds to editing requests
 - 📈 Benchmarked editing models to find one that produced better copy in less time
 
 ### Software Engineer, Model Development | Instabase | Jul 2020 - May 2025
